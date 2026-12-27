@@ -21,13 +21,3 @@ Helping teams put Claude to work — across Claude, Claude Code, the Developer P
 - **DeepCast** — Founder (AI-powered podcast discovery & intelligence)
 - **Other** — Advisor, angel, and occasional builder of weird side projects
 
-## Style
-
-Finds the fastest path that actually works. Comfortable moving between product, code, strategy, and customer reality. Known for shipping useful things rather than perfect ones.
-
-## Interests
-
-Agency · Curiosity · AI tooling · Building ·
-
----
-
